@@ -1,0 +1,43 @@
+.mainContainerP {
+    width: 100vw;
+    height: 100vh;
+
+
+    .profilePhoto {
+        width: 100%;
+        height: 250px;
+        background: gray;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .containerPhoto {
+            width: 200px;
+            aspect-ratio: 1;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+            .selectPhoto {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                img {
+                    width: 200px;
+                    aspect-ratio: 1;
+                    border-radius: 50%;
+                    cursor: pointer;
+                    object-fit: cover;
+                }
+            }
+
+            .inputP {
+                display: none;
+            }
+
+        }
+    }
+}

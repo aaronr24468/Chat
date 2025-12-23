@@ -1,0 +1,226 @@
+.chatMain {
+    width: 100vw;
+    height: 100vh;
+
+
+    .mainContainer {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+
+        .options {
+            width: 80px;
+            height: 100%;
+            background: #987D9A;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 60px 5px 25px 5px;
+
+
+
+            .infoUser {
+                width: 100%;
+                aspect-ratio: 1;
+                
+                
+                .userImage {
+                    width: 100%;
+                    aspect-ratio: 1;
+                    object-fit: cover;
+                    border: 1px solid black;
+                    border-radius: 50%;
+                }
+            }
+
+            .logOut {
+                width: 100%;
+                aspect-ratio: auto;
+                border: 1px solid black;
+
+                .btnLogOut {
+                    width: 100%;
+                    aspect-ratio: 1;
+                    border: none;
+                    background: none;
+                    cursor: pointer;
+                    background: #faf3f000;
+                    transition: background 0.1s linear;
+                    border: 1px solid black;
+
+                    img {
+                        width: 30px;
+                    }
+
+                    &:hover {
+                        background: #faf3f0;
+                    }
+                }
+            }
+        }
+
+        .friendList {
+            width: 250px;
+            height: 100%;
+            background: #987D9A;
+            padding: 60px 0 25px 0;
+            overflow: hidden;
+
+            .listContainer {
+                width: 100%;
+                height: 100%;
+                background: #B5C0D0;
+                border-radius: 20px 0 0 0;
+                border: 1px solid rgb(224, 224, 224);
+                overflow-x: hidden;
+                display: flex;
+                flex-direction: column;
+                padding: 10px 10px 50px 10px;
+                gap: 10px;
+                overflow-y: scroll;
+                scrollbar-width: thin;
+
+                .recipient {
+                    width: 100%;
+                    padding: 5px;
+                    background: rgba(103, 103, 103, 0.319);
+                    border-radius: 5px;
+                    cursor: pointer;
+                    display: flex;
+                    flex-flow: row-reverse;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 5px 30px 5px 30px;
+                    gap: 5px;
+                    
+                    
+
+                    img{
+                        width: 40px;
+                        aspect-ratio: 1;
+                        border-radius: 50%;
+                        object-fit: cover;
+                        user-select: none;
+                    }
+                }
+            }
+        }
+
+        .chat {
+            width: 100%;
+            height: 100%;
+            overflow-y: hidden;
+            background: #987D9A;
+            padding: 60px 20px 25px 20px;
+            display: flex;
+            flex-direction: column;
+
+            .destination {
+                width: 100%;
+                height: 50px;
+                background: #B5C0D0;
+                margin-bottom: 5px;
+                display: flex;
+                align-items: center;
+                padding: 10px;
+                border-radius: 0 20px 0 0;
+            }
+
+            .msgReceive {
+                width: 100%;
+                height: 100%;
+                border: 1px solid black;
+                padding: 10px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                /* display: grid;
+                grid-auto-flow: row;
+                grid-template-columns: auto;
+                grid-template-rows: auto; */
+                align-items: flex-start;
+                overflow-x: hidden;
+                overflow-y: scroll;
+                scrollbar-width: thin;
+                gap: 5px;
+
+                .msg {
+                    width: 100%;
+                    height: fit-content;
+                    display: flex;
+                    justify-content: flex-start;
+        
+                    .user{
+                        width: 50%;
+                        align-self: flex-end;
+                        border-bottom: 1px solid rgba(0, 0, 0, 0.246);
+                        background: #E1EACD;
+                        padding: 0 0 0 10px;
+                        border-radius: 10px;
+                        border: 1px solid black;
+                    }
+                }
+                .msgR{
+                    width: 100%;
+                    height: fit-content;
+                    display: flex;
+                    justify-content: end;
+
+                    .recieve{
+                        width: 50%;
+                        text-align: right;
+                        background: #ADB2D4;
+                        border-radius: 10px;
+                        padding: 0 10px 0 0;
+                        border: 1px solid black;
+                    }
+                }
+            }
+
+            .inputText {
+                width: 100%;
+                height: 50px;
+
+                .containerInput {
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    padding: 0 10px 0 10px;
+                    border-bottom: 1px solid black;
+                    gap: 10px;
+
+                    input {
+                        width: 100%;
+                        height: 70%;
+                        background: none;
+                        border: none;
+                        box-shadow: inset 0 0 3px black;
+                        border-radius: 10px;
+                        padding: 0 10px 0 10px;
+                        outline: none;
+                        font-family: sans-serif;
+                    }
+
+                    .btnSend {
+                        width: 60px;
+                        height: 70%;
+                        background: none;
+                        border: none;
+                        box-shadow: inset 0 0 5px black;
+                        border-radius: 10px;
+
+                        &:hover {
+                            box-shadow: 0 0 5px black;
+                        }
+
+                        &:active {
+                            box-shadow: inset 0 0 5px black;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
