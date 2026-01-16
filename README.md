@@ -6,6 +6,22 @@ Este proyecto forma parte de un sistema desacoplado (frontend + backend separado
 
 ---
 
+## 🚀 Demo en Producción
+
+- Frontend: https://chatty-ff143.firebaseapp.com/login
+
+---
+## 🔑 Usuarios de prueba
+
+Para probar la aplicación sin necesidad de registrarse, puedes usar las siguientes credenciales:
+
+### Usuario estándar
+- Username: aaronr244
+- Password: MYGGsrn98
+- Username: sabanita18
+- Password: Sabanita18
+---
+
 ## 🚀 Funcionalidades
 
 - Autenticación de usuarios mediante **cookies httpOnly**
